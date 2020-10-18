@@ -26,7 +26,7 @@
 
 ## Describe Tail{}
 - It should return 9 if the array is [7, 5, 9].
-- it should return 'hello' if the array is ['hello','Hi'}.
+- it should return 'Hi' if the array is ['hello','Hi'}.
 - It should return null if the array is empty.
 
 ## Describe Mid{}
