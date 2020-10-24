@@ -11,7 +11,7 @@
 ## Describe Min{}
 - It should return 0.003 when the arguments are 0.01 and 0.003
 - It should return 2 when the arguments are 2 and 3.
-- It should return -4 when the arguments are -4 and -5.
+- It should return -5 when the arguments are -4 and -5.
 
 
 ## Describe Max{}
