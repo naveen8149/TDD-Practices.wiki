@@ -15,7 +15,7 @@
 
 
 ## Describe Max{}
-- It should return -8 when the arguments are -4 and -8.
+- It should return -4 when the arguments are -4 and -8.
 - It should return 9 when the arguments are 9 and 9.
 - It should return 0.01 when the arguments are 0.01 and 0.006.
 
